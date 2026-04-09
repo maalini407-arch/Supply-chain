@@ -1,20 +1,69 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/f2d28618-08ae-42a5-a253-a448631f01de
-
-## Run Locally
-
-**Prerequisites:**  Node.js
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+📦 Supply Chain Analysis
+
+📌 Overview
+
+This project analyzes supply chain data to improve efficiency, reduce costs, and enhance decision-making. It focuses on understanding inventory, logistics, and demand patterns to optimize operations.
+
+---
+
+🎯 Objectives
+
+- Analyze supply chain performance
+- Identify delays and inefficiencies
+- Improve inventory management
+- Support demand forecasting
+
+---
+
+🛠️ Tech Stack
+
+- Python (Pandas, NumPy)
+- Data Visualization (Matplotlib / Seaborn / Power BI)
+- SQL / Excel
+
+---
+
+📊 Features
+
+- Inventory Analysis
+- Logistics & Delivery Tracking
+- Demand Analysis
+- Cost Optimization
+- Data Visualization
+
+---
+
+📂 Project Structure
+
+Supply-chain/
+│── data/
+│── notebooks/
+│── scripts/
+│── visuals/
+│── README.md
+
+---
+
+🚀 Getting Started
+
+git clone https://github.com/maalini407-arch/Supply-chain
+cd Supply-chain
+pip install -r requirements.txt
+jupyter notebook
+
+---
+
+📈 Future Scope
+
+- Machine Learning for forecasting
+- Real-time data integration
+- Interactive dashboard
+
+---
+
+👩‍💻 Author
+
+Maalini
+
